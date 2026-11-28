@@ -240,12 +240,19 @@ audio_emitter_position(aem, x, y, 0);
           <argument>
             <kind>1</kind>
             <string>///Check if have not crossed any line and spin if enabled
+globalvar skinset;
 if x &lt; cars_line_left.x or x &gt; cars_line_right.x {
     if not dead {
         dead = true;
         sprite_index ++;
         global.cars_killed ++;
         global.wanted_level += 1 / (1 + wanted_level);
+        switch (skinset){
+            case "HALLOWEEN":
+                var inst_soul = instance_create(x, y, obj_soul);
+                if object_index == obj_player then inst_soul.image_blend = $3636FF;
+                break;
+        }
         audio_play_sound_on(aem, choose(sound_scream_1, sound_scream_2, sound_scream_3, sound_scream_4, sound_scream_5), false, 40);
     }
     spinning = true;
@@ -346,7 +353,7 @@ if self.object_index != obj_player and spinning = false {
           <argument>
             <kind>1</kind>
             <string>///Die only if crash came from behind or forward. Repel otherwise.
-globalvar cars_left, achievements_vars;
+globalvar cars_left, achievements_vars, skinset;
 if other == noone then return noone;
 
 if ( self.object_index == obj_player or other.object_index == obj_player ) and obj_player == noone then return noone;
@@ -392,7 +399,17 @@ if car != noone { // We just got crashed
     achievements_vars[? 'cars_killed'] ++;
     
     sprite_index = sprite_dead;
-    audio_play_sound_on(aem, sound_crash, false, 20);
+    switch (skinset){
+        case "HALLOWEEN":
+            audio_play_sound_on(aem, sound_punch, false, 20);
+            audio_play_sound_on(aem, choose(sound_scream_1, sound_scream_2, sound_scream_3, sound_scream_4, sound_scream_5), false, 40);
+            var inst_soul = instance_create(x, y, obj_soul);
+            if object_index == obj_player then inst_soul.image_blend = $3636FF;
+            break;
+        default:
+            audio_play_sound_on(aem, sound_crash, false, 20);
+            break;
+    }
     vspeed = background_vspeed[0];
     wanted_level += 1 / (1 + wanted_level);
 } else { // No, just side hit. Repel myself.

@@ -38,6 +38,7 @@
       <sound>sound\sound_music_clunky_old_time_piano</sound>
       <sound>sound\sound_music_a_sad_goodbye</sound>
       <sound>sound\sound_music_good_morning_doctor_weird</sound>
+      <sound>sound\sound_music_manic_8_bit_halloween</sound>
       <sound>sound\sound_music_goofy_mischief</sound>
       <sound>sound\sound_music_bonkers_for_arcades</sound>
       <sound>sound\sound_music_into_battle_v001</sound>
@@ -74,6 +75,10 @@
     <sound>sound\sound_yaay</sound>
     <sound>sound\sound_moneycar_crash</sound>
     <sound>sound\snd_cannon</sound>
+    <sound>sound\sound_coin_click</sound>
+    <sound>sound\sound_click_fail</sound>
+    <sound>sound\sound_trombone</sound>
+    <sound>sound\sound_punch</sound>
     <sounds name="pirate">
       <sound>sound\snd_pir1</sound>
       <sound>sound\snd_pir2</sound>
@@ -84,15 +89,23 @@
       <sound>sound\snd_pir7</sound>
       <sound>sound\snd_pir8</sound>
     </sounds>
-    <sound>sound\sound_coin_click</sound>
-    <sound>sound\sound_click_fail</sound>
-    <sound>sound\sound_trombone</sound>
   </sounds>
   <sprites name="sprites">
     <sprites name="achievements">
       <sprite>sprites\spr_achivement</sprite>
       <sprite>sprites\spr_achivement_large</sprite>
       <sprite>sprites\spr_ach_trophy</sprite>
+    </sprites>
+    <sprites name="skins_haloween">
+      <sprite>sprites\spr_car_halloween</sprite>
+      <sprite>sprites\spr_car_halloween_dead</sprite>
+      <sprite>sprites\spr_ambulance_halloween</sprite>
+      <sprite>sprites\spr_ambulance_halloween_dead</sprite>
+      <sprite>sprites\spr_moneycar_halloween</sprite>
+      <sprite>sprites\spr_moneycar_halloween_dead</sprite>
+      <sprite>sprites\spr_police_halloween</sprite>
+      <sprite>sprites\spr_police_halloween_dead</sprite>
+      <sprite>sprites\spr_soul_good</sprite>
     </sprites>
     <sprites name="skins_classic">
       <sprite>sprites\spr_car</sprite>
@@ -170,6 +183,8 @@
       <sprite>sprites\spr_player_truck_dead</sprite>
       <sprite>sprites\spr_player_pirate</sprite>
       <sprite>sprites\spr_player_pirate_dead</sprite>
+      <sprite>sprites\spr_player_halloween</sprite>
+      <sprite>sprites\spr_player_halloween_dead</sprite>
     </sprites>
     <sprites name="gas">
       <sprite>sprites\spr_gas_future</sprite>
@@ -192,6 +207,7 @@
     <background>background\background_trophies</background>
     <background>background\img_early_access</background>
     <background>background\loading_screen</background>
+    <background>background\background_halloween</background>
   </backgrounds>
   <paths name="paths">
     <path>paths\path_player_entrance</path>
@@ -255,6 +271,7 @@
       <script>scripts\ds_map_to_list.gml</script>
     </scripts>
     <script>scripts\file_text_read_whole.gml</script>
+    <script>scripts\sprite_set_fps.gml</script>
   </scripts>
   <fonts name="fonts">
     <font>fonts\font_small</font>
@@ -360,6 +377,7 @@
     <object>objects\obj_bomb</object>
     <object>objects\obj_save_game</object>
     <object>objects\obj_cannon_ball</object>
+    <object>objects\obj_soul</object>
   </objects>
   <rooms name="rooms">
     <room>rooms\room__init__</room>

@@ -38,6 +38,8 @@ Tomáš Hlaváček - art director (except textures that ones created by someone 
 - [click error](http://soundbible.com/1540-Computer-Error-Alert.html) by Mike Koenig under [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/)
 - [fail trombone](https://www.coolutils.com/Online/Image-Converter/) by Joe Lamb under [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/)
 - [ovation sound](http://soundbible.com/1647-Ovation.html) by Mike Koenig under [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/)
+- [classic era cars and police](https://github.com/PheasantsTech/KeepLeftAndroid)
+- [punch sound](http://soundbible.com/2069-Realistic-Punch.html) by Mark DiAngelo [Attribution 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 
 # Music
@@ -63,6 +65,8 @@ Tomáš Hlaváček - art director (except textures that ones created by someone 
 "Good Morning Doctor Weird"
 
 "Puzzle Game 5 Looping"
+
+"Manic 8 Bit Halloween"
 
 by Eric Matyas
 

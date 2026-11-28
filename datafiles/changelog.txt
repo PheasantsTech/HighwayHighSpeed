@@ -1,4 +1,11 @@
 Changelog
+====Version 1.2=====
+31/10/17
+Halloween update!
+- added playable character & whole new skinset
+- decreased pirate ship price
+- added more bugs so we can fix them in next update
+
 ====Version 1.1=====
 16/09/17
 - added cash system & bank car

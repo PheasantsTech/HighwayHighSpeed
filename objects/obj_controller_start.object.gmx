@@ -160,7 +160,8 @@ globalvar achievements_vars, game_version;
 
 if achievements_vars[? 'first_run'] {
     alarm[0] = room_speed;
-    http_get("https://adamhlavacek.com/hhs.php");
+    if os_browser == browser_not_a_browser
+        http_get("https://adamhlavacek.com/hhs.php");
 } else if achievements_vars[? 'game_version'] != game_version {
     achievements_vars[? 'game_version'] = game_version;
     show_message_async(file_text_read_whole("changelog.txt"));

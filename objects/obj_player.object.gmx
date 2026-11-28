@@ -287,6 +287,8 @@ if car_type == "PIRATE" {
     pirate_tick = 0;
     pirate_cannon = 0;
     pirate_cannon_salve = 1;
+} else if car_type == "HORSE" {
+    image_speed = sprite_set_fps(90);
 }
 </string>
           </argument>

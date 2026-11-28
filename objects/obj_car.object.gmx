@@ -117,6 +117,9 @@ switch ( skinset ){
     case "CLASSIC":
         sprite_index = spr_car;
         break;
+    case "HALLOWEEN":
+        sprite_index = spr_car_halloween;
+        sprite_set_fps(11);
 }
 
 image_index = irandom(sprite_get_number(sprite_index));

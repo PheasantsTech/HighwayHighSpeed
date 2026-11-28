@@ -641,6 +641,11 @@ switch car_type {
         music_start(sound_music_insane_gameplay);
         obj_touchpad.sprite_index = spr_steering_helm;
         break;
+    case "HORSEMAN":
+        skinset = "HALLOWEEN";
+        music_start(sound_music_manic_8_bit_halloween);
+        obj_touchpad.sprite_index = spr_steering_helm;
+        break;
 }
 
 switch skinset {
@@ -648,6 +653,8 @@ switch skinset {
         obj_touchpad.sprite_index = spr_steering_cool;
         background_visible[1] = true;
         break;
+    case "HALLOWEEN":
+        background_index[0] = background_halloween;
 }
 </string>
           </argument>

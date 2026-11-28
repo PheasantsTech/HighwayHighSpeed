@@ -46,6 +46,10 @@ switch ( skinset ){
     case "CLASSIC":
         sprite_index = spr_police;
         break;
+    case "HALLOWEEN":
+        sprite_index = spr_police_halloween;
+        sprite_set_fps(15);
+        break;
 }
 
 </string>
